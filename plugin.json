@@ -1,0 +1,17 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "agent-skills",
+  "displayName": "Agent Skills",
+  "version": "1.0.0",
+  "description": "Reusable Agent Skills for deep codebase ownership reviews, implicit state-machine refactoring, and productization.",
+  "author": {
+    "name": "ytsu-ki",
+    "url": "https://github.com/ytsu-ki"
+  },
+  "repository": "https://github.com/ytsu-ki/agent-skills",
+  "suggestedPrompts": [
+    "/review",
+    "/review state",
+    "/review diff ui"
+  ]
+}
